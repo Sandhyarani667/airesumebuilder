@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>AI Resume Builder</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body{
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            min-height: 100vh;
+        }
+
+        .hero-card{
+            border-radius: 25px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+    <!-- TOP BAR -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <h3 class="text-white fw-bold">
+            AI Resume Builder
+        </h3>
+
+        <div>
+
+            <span class="text-white me-3 fw-semibold">
+
+                Welcome, {{ request.user.username }}
+
+            </span>
+
+            <a href="/logout/" class="btn btn-danger">
+
+                Logout
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- MAIN CARD -->
+    <div class="card shadow-lg border-0 p-5 text-center hero-card mt-5">
+
+        <h1 class="display-4 fw-bold text-primary">
+
+            Build Professional AI Resumes
+
+        </h1>
+
+        <p class="lead text-secondary mt-3">
+
+            Create modern resumes instantly using AI-powered resume generation.
+
+        </p>
+
+        <a href="/resume/" class="btn btn-primary btn-lg mt-4 px-5">
+
+            Build Resume
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
